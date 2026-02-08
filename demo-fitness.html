@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фитнес-клуб ProFit - Демо</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+        header {
+            position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95);
+            padding: 1.5rem 0; box-shadow: 0 2px 20px rgba(0,0,0,0.1); z-index: 1000;
+        }
+        nav { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex;
+            justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.3rem; font-weight: 700; color: #ff6b35; }
+        nav a { text-decoration: none; color: #333; margin: 0 1.5rem; font-weight: 500; }
+        nav a:hover { color: #ff6b35; }
+        .hero {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white; padding: 150px 2rem 100px; text-align: center; margin-top: 60px;
+            position: relative; overflow: hidden;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; font-weight: 800; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95; }
+        .btn {
+            display: inline-block; background: white; color: #ff6b35; padding: 12px 35px;
+            border-radius: 50px; text-decoration: none; font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); transition: all 0.3s;
+        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        section { padding: 80px 0; }
+        h2 { font-size: 2.5rem; margin-bottom: 3rem; text-align: center; position: relative; }
+        h2::after {
+            content: ''; display: block; width: 60px; height: 5px;
+            margin: 10px auto 0; border-radius: 5px; background: #ff6b35;
+        }
+        .classes {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem; margin-top: 2rem;
+        }
+        .class-card {
+            background: #f5f5f5; padding: 2rem; border-radius: 10px;
+            transition: all 0.3s; text-align: center;
+        }
+        .class-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(255,107,53,0.2); }
+        .class-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .class-card h3 { margin-bottom: 1rem; color: #ff6b35; }
+        .schedule { background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white; padding: 2rem; border-radius: 10px; margin-top: 2rem; text-align: center; }
+        .trainers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem; margin-top: 2rem; }
+        .trainer-card { background: #f5f5f5; padding: 2rem; border-radius: 10px; text-align: center; }
+        .trainer-card h3 { color: #ff6b35; margin: 1rem 0; }
+        footer { background: #333; color: white; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav a { margin: 0 1rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">💪 ProFit</div>
+            <div>
+                <a href="#classes">Группы</a>
+                <a href="#trainers">Тренеры</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Фитнес-клуб ProFit</h1>
+            <p>Ваша дорога к идеальной форме</p>
+            <a href="#contact" class="btn">Попробовать бесплатно</a>
+        </div>
+    </section>
+
+    <section id="classes">
+        <div class="container">
+            <h2>Наши группы</h2>
+            <div class="classes">
+                <div class="class-card">
+                    <div class="class-icon">🏃</div>
+                    <h3>Кардио</h3>
+                    <p>Аэробные тренировки для выносливости</p>
+                    <p><strong>Пн, Ср, Пт 18:00</strong></p>
+                </div>
+                <div class="class-card">
+                    <div class="class-icon">🏋️</div>
+                    <h3>Силовой</h3>
+                    <p>Работа с железом и гантелями</p>
+                    <p><strong>Ср, Пт, Вс 19:00</strong></p>
+                </div>
+                <div class="class-card">
+                    <div class="class-icon">🧘</div>
+                    <h3>Йога</h3>
+                    <p>Гибкость и релаксация</p>
+                    <p><strong>Пн, Ср, Пт 17:00</strong></p>
+                </div>
+            </div>
+            <div class="schedule">
+                <h3>Членство от 1500 ₽/месяц</h3>
+                <p>Безлимитные посещения + личный тренер</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="trainers" style="background: #f9f9f9;">
+        <div class="container">
+            <h2>Наши тренеры</h2>
+            <div class="trainers">
+                <div class="trainer-card">
+                    <div style="font-size: 3rem;">🧑‍🏫</div>
+                    <h3>Иван Петров</h3>
+                    <p>Инструктор по кардио</p>
+                    <p>Опыт: 5 лет</p>
+                </div>
+                <div class="trainer-card">
+                    <div style="font-size: 3rem;">🧑‍🏫</div>
+                    <h3>Мария Сидорова</h3>
+                    <p>Тренер по силовым</p>
+                    <p>Опыт: 7 лет</p>
+                </div>
+                <div class="trainer-card">
+                    <div style="font-size: 3rem;">🧑‍🏫</div>
+                    <h3>Алексей Волков</h3>
+                    <p>Инструктор йоги</p>
+                    <p>Опыт: 8 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: linear-gradient(135deg, #ff6b35, #f7931e); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Начните тренироваться</h2>
+            <p style="margin-top: 2rem; font-size: 1.1rem;">📞 +7 (495) 987-65-43</p>
+            <p>📍 Москва, Фитнес-центр 5</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Фитнес-клуб ProFit. Создано с помощью Алексея.</p>
+    </footer>
+</body>
+</html>

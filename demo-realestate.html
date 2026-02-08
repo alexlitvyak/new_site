@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Realty - Демо агентства недвижимости</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; }
+        header {
+            position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95);
+            padding: 1.5rem 0; box-shadow: 0 2px 20px rgba(0,0,0,0.1); z-index: 1000;
+        }
+        nav { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex;
+            justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.3rem; font-weight: 700; color: #2c3e50; }
+        nav a { text-decoration: none; color: #333; margin: 0 1.5rem; font-weight: 500; }
+        nav a:hover { color: #2c3e50; }
+        .hero {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white; padding: 150px 2rem 100px; text-align: center; margin-top: 60px;
+            position: relative; overflow: hidden;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; font-weight: 800; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95; }
+        .btn {
+            display: inline-block; background: white; color: #2c3e50; padding: 12px 35px;
+            border-radius: 50px; text-decoration: none; font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); transition: all 0.3s;
+        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        section { padding: 80px 0; }
+        h2 { font-size: 2.5rem; margin-bottom: 3rem; text-align: center; position: relative; }
+        h2::after {
+            content: ''; display: block; width: 60px; height: 5px;
+            margin: 10px auto 0; border-radius: 5px; background: #2c3e50;
+        }
+        .properties {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem; margin-top: 2rem;
+        }
+        .property-card {
+            background: white; border-radius: 10px; overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: all 0.3s;
+        }
+        .property-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+        .property-image {
+            width: 100%; height: 200px;
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            display: flex; align-items: center; justify-content: center;
+            color: white; font-size: 3rem;
+        }
+        .property-info { padding: 1.5rem; }
+        .property-info h3 { color: #2c3e50; margin-bottom: 0.5rem; }
+        .property-info p { color: #666; margin-bottom: 0.5rem; }
+        .price { font-size: 1.3rem; color: #2c3e50; font-weight: 700; margin-top: 1rem; }
+        .advantages {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem; margin-top: 2rem;
+        }
+        .advantage { text-align: center; padding: 2rem; background: #f9f9f9; border-radius: 10px; }
+        .advantage-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        footer { background: #333; color: white; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav a { margin: 0 1rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏠 Elite Realty</div>
+            <div>
+                <a href="#properties">Объекты</a>
+                <a href="#advantages">О нас</a>
+                <a href="#contact">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Elite Realty</h1>
+            <p>Найдите дом своей мечты в Москве</p>
+            <a href="#contact" class="btn">Найти квартиру</a>
+        </div>
+    </section>
+
+    <section id="properties">
+        <div class="container">
+            <h2>Актуальные предложения</h2>
+            <div class="properties">
+                <div class="property-card">
+                    <div class="property-image">🏢</div>
+                    <div class="property-info">
+                        <h3>Апартаменты в центре</h3>
+                        <p>🏘️ Тверской район</p>
+                        <p>🛏️ 2 комнаты, 65 м²</p>
+                        <p>✨ Свежий ремонт, стильный дизайн</p>
+                        <div class="price">12 500 000 ₽</div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">🏗️</div>
+                    <div class="property-info">
+                        <h3>Новостройка</h3>
+                        <p>🏘️ Девяткино</p>
+                        <p>🛏️ 3 комнаты, 85 м²</p>
+                        <p>✨ Панорамное окно, вид на город</p>
+                        <div class="price">8 900 000 ₽</div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">🏡</div>
+                    <div class="property-info">
+                        <h3>Коттедж</h3>
+                        <p>🏘️ Подмосковье</p>
+                        <p>🛏️ 4 комнаты, 200 м²</p>
+                        <p>✨ Участок 10 соток, бассейн</p>
+                        <div class="price">18 500 000 ₽</div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">🏢</div>
+                    <div class="property-info">
+                        <h3>Студия</h3>
+                        <p>🏘️ Академический</p>
+                        <p>🛏️ 1 комната, 35 м²</p>
+                        <p>✨ Отличная инвестиция</p>
+                        <div class="price">5 200 000 ₽</div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">🏬</div>
+                    <div class="property-info">
+                        <h3>Офисное пространство</h3>
+                        <p>🏘️ Бизнес-центр</p>
+                        <p>📊 120 м², выход в коридор</p>
+                        <p>✨ Готовое рабочее место</p>
+                        <div class="price">15 000 000 ₽</div>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="property-image">🏠</div>
+                    <div class="property-info">
+                        <h3>Пентхаус</h3>
+                        <p>🏘️ Хамовники</p>
+                        <p>🛏️ 5 комнат, 250 м²</p>
+                        <p>✨ Премиум, терраса 40 м²</p>
+                        <div class="price">45 000 000 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" style="background: #f9f9f9;">
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="advantages">
+                <div class="advantage">
+                    <div class="advantage-icon">👥</div>
+                    <h3>Опытная команда</h3>
+                    <p>20+ лет на рынке недвижимости</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage-icon">🎯</div>
+                    <h3>Четкий результат</h3>
+                    <p>Быстрое закрытие сделки</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage-icon">💰</div>
+                    <h3>Лучшие цены</h3>
+                    <p>Честная стоимость, без скрытых платежей</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background: linear-gradient(135deg, #2c3e50, #34495e); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Свяжитесь с нашими агентами</h2>
+            <p style="margin-top: 2rem; font-size: 1.1rem;">📞 +7 (495) 555-11-22</p>
+            <p>📍 Москва, ул. Никольская, 10</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Elite Realty. Создано с помощью Алексея.</p>
+    </footer>
+</body>
+</html>
